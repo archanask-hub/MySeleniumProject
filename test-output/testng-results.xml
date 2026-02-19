@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-02-19T12:44:56 IST" name="Default suite" finished-at="2026-02-19T12:45:04 IST" duration-ms="8503">
+    <groups>
+    </groups>
+    <test started-at="2026-02-19T12:44:56 IST" name="Default test" finished-at="2026-02-19T12:45:04 IST" duration-ms="8503">
+      <class name="demo.DesiredCapabilities_ChromeOptions">
+        <test-method signature="localCapabilities_modernOptions_demo()[pri:0, instance:demo.DesiredCapabilities_ChromeOptions@2a65fe7c]" started-at="2026-02-19T12:44:56 IST" name="localCapabilities_modernOptions_demo" finished-at="2026-02-19T12:45:04 IST" duration-ms="8456" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- localCapabilities_modernOptions_demo -->
+      </class> <!-- demo.DesiredCapabilities_ChromeOptions -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
